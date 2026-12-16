@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in Lexika Code is broken or does not work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be public. Remove passwords, API keys, private code, and personal details before you submit it.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Say what you expected and what you got instead. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Lexika Code version
+      description: Shown in Settings → About, or run `t3 --version`.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: App and operating system
+      placeholder: Desktop app, Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Error details or logs
+      description: Paste any error text here. Check it for private details first.
+      render: text
