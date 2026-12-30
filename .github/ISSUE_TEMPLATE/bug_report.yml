@@ -27,7 +27,7 @@ body:
     id: version
     attributes:
       label: Lexika Code version
-      description: Shown in Settings → About, or run `t3 --version`.
+      description: Shown in Settings → About, or run `lexika --version`.
     validations:
       required: true
   - type: input

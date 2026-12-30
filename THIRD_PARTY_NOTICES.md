@@ -1,6 +1,6 @@
 # Third-party notices
 
-Lexika Code, including `install.sh` and `install.ps1` in this repository, is based on [T3 Code](https://github.com/pingdotgg/t3code), which is available under this license:
+Lexika Code, including `install.sh` and `install.ps1` in this repository, contains software available under this license:
 
 ```text
 MIT License
