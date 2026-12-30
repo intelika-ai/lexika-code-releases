@@ -6,21 +6,17 @@ This repository is for downloads and bug reports. The source code is not public.
 
 ## Download
 
-**There are no releases yet.** When the first one is out, you will find it on the [Releases page](https://github.com/intelika-ai/lexika-code-releases/releases), and the commands below will start working.
+Get the [latest stable desktop release](https://github.com/intelika-ai/lexika-code-releases/releases/latest) and choose the installer for your computer.
 
-Install the `t3` command on macOS or Linux:
+| System | Download |
+| --- | --- |
+| macOS on Apple silicon | `.dmg` |
+| Windows x64 | `.exe` |
+| Linux x64 | `.AppImage` or `.deb` |
 
-```sh
-curl -fsSL https://raw.githubusercontent.com/intelika-ai/lexika-code-releases/main/install.sh | sh
-```
+If you installed an earlier build without an update feed, install the latest stable release once. The desktop app checks for new stable versions automatically and asks before downloading and installing them. The `.yml` and `.blockmap` files are for the updater.
 
-On Windows, in PowerShell:
-
-```powershell
-irm https://raw.githubusercontent.com/intelika-ai/lexika-code-releases/main/install.ps1 | iex
-```
-
-Both scripts check the download against the checksums published with the release. Run `t3 update` to update later.
+The standalone command-line installers require CLI archives, which are not included in these desktop releases.
 
 The `t3` package on npm is T3 Code, a different app. Do not use `npx t3` to install Lexika Code.
 
